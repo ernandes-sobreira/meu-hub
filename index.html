@@ -305,6 +305,13 @@
     }
     .validation-legend b{color:#ffd54a}
 
+    .portfolio-entry{margin:19px 0 6px;padding:18px 20px;border:1px solid #b7d6c9;border-left:5px solid #247058;border-radius:15px;background:#f6fbf7;color:#193d34}
+    .portfolio-entry h2{margin:0 0 5px;font-size:1.25rem}
+    .portfolio-entry p{margin:0 0 12px;font-size:.9rem;color:#405c53;line-height:1.5}
+    .portfolio-entry nav{display:flex;flex-wrap:wrap;gap:8px}
+    .portfolio-entry a{display:inline-flex;align-items:center;min-height:42px;padding:8px 13px;background:#fff;border:1px solid #bad3c8;border-radius:8px;color:#164934;text-decoration:none;font-size:.87rem;font-weight:700}
+    .portfolio-entry a:first-child{background:#174e40;color:#fff;border-color:#174e40}
+    .portfolio-entry a:hover,.portfolio-entry a:focus-visible{text-decoration:underline;text-underline-offset:3px}
   </style>
 </head>
 
@@ -342,6 +349,19 @@
       </aside>
     </header>
 
+
+    <section class="portfolio-entry" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title">Meu portfólio</h2>
+      <p>Áreas de atuação, projetos, competências e próximos passos.</p>
+      <nav aria-label="Atalhos do portfólio">
+        <a href="portfolio/">Abrir portfólio</a>
+        <a href="portfolio/#area/jogos">Todos os jogos</a>
+        <a href="portfolio/#area/bncc">Jogos da BNCC</a>
+        <a href="portfolio/#area/easy-lattes">Easy Lattes</a>
+        <a href="portfolio/#area/mona">MONA</a>
+        <a href="portfolio/#foco">Meu foco</a>
+      </nav>
+    </section>
 
     <div class="hub-tools">
       <input id="hubSearch" type="search" placeholder="🔎 Buscar app, tema ou palavra-chave..." autocomplete="off">

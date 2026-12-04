@@ -1,0 +1,566 @@
+{
+  "groups": [
+    {
+      "id": "ensinar",
+      "title": "Ensino e jogos",
+      "color": "teal"
+    },
+    {
+      "id": "orientar",
+      "title": "Análises e orientação",
+      "color": "blue"
+    },
+    {
+      "id": "gerir",
+      "title": "Plataformas e gestão",
+      "color": "plum"
+    },
+    {
+      "id": "pesquisar",
+      "title": "Pesquisa, criação e vida pessoal",
+      "color": "clay"
+    }
+  ],
+  "areas": [
+    {
+      "id": "jogos",
+      "group": "ensinar",
+      "title": "Todos os jogos",
+      "subtitle": "Acervo completo e seleção de dez jogos avulsos.",
+      "stage": "uso",
+      "mode": "digital",
+      "skill": "Crio jogos que transformam processos ambientais e científicos em escolhas do jogador.",
+      "audience": "Professores, estudantes e famílias.",
+      "delivery": "Um jogo para explorar um tema específico, com objetivo de aprendizagem e uma atividade que pode acompanhar a aula.",
+      "next": "Completar os testes em celular e computador dos dez candidatos e preparar a atividade de cada jogo.",
+      "resources": [
+        {
+          "title": "Jogos Ambientais",
+          "url": "https://ernandes-sobreira.github.io/jogos-ambientais/",
+          "description": "Plataforma original com jogos por disciplina e por bioma."
+        }
+      ]
+    },
+    {
+      "id": "bncc",
+      "group": "ensinar",
+      "title": "Jogos da BNCC",
+      "subtitle": "Trilha de Ciências do 6º ao 9º ano, por semana.",
+      "stage": "uso",
+      "mode": "digital",
+      "skill": "Organizo Ciências em sequências jogáveis com objetivos, níveis e habilidades da BNCC.",
+      "audience": "Professores de Ciências dos anos finais do ensino fundamental.",
+      "delivery": "Quarenta semanas por ano escolar, planos de aula, mapa das habilidades e ficha para aplicação em turma.",
+      "next": "Aplicar uma sequência com uma turma e registrar os ajustes antes de definir a modalidade de acesso.",
+      "resources": [
+        {
+          "title": "Trilha completa de Ciências",
+          "url": "https://ernandes-sobreira.github.io/jogos-ambientais/ciencias/",
+          "description": "Página de entrada dos quatro anos escolares."
+        },
+        {
+          "title": "Mapa de habilidades",
+          "url": "https://ernandes-sobreira.github.io/jogos-ambientais/ciencias/bncc.html",
+          "description": "Relação entre habilidades da BNCC e semanas da trilha."
+        },
+        {
+          "title": "Ficha de aplicação em turma",
+          "url": "https://ernandes-sobreira.github.io/jogos-ambientais/ciencias/piloto.html",
+          "description": "Registro de observações de uma aula-piloto."
+        }
+      ]
+    },
+    {
+      "id": "estatistica-no-mundo-real",
+      "group": "ensinar",
+      "title": "Estatística no Mundo Real",
+      "subtitle": "Ensino de médias e gráficos com dados reais em 3D.",
+      "stage": "melhoria",
+      "mode": "digital",
+      "skill": "Transformo medidas, escalas e distribuições em situações que o aluno pode explorar e explicar.",
+      "audience": "Turmas de ensino médio e de introdução à estatística.",
+      "delivery": "Um jogo 3D com gráficos e uma missão de médias baseada nas cotas do rio Paraguai em Cáceres.",
+      "next": "Aperfeiçoar a escalada proporcional às barras, a leitura dos eixos e a jogabilidade no celular.",
+      "resources": [
+        {
+          "title": "Estatística do Mundo Real",
+          "url": "https://ernandes-sobreira.github.io/jogos-ambientais/estatistica-mundo-real/",
+          "description": "Título da versão jogável no acervo Jogos Ambientais."
+        },
+        {
+          "title": "Expedição Pantanal",
+          "url": "https://ernandes-sobreira.github.io/jogos-ambientais/estatistica-mundo-real/pantanal.html",
+          "description": "Missão sobre médias e cotas do rio Paraguai."
+        },
+        {
+          "title": "Rio em Dados",
+          "description": "Laboratório de estatística do CIC com dados do rio.",
+          "url": "https://cic-rio-paraguai-estatistica.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "docencia-e-extensao",
+      "group": "ensinar",
+      "title": "Docência e extensão",
+      "subtitle": "Disciplinas, oficinas e educação climática.",
+      "stage": "experiencia",
+      "mode": "agenda",
+      "skill": "Planejo aulas, oficinas e percursos de formação em que a turma usa dados, mapas e situações do território.",
+      "audience": "Escolas, universidades, grupos de formação e projetos de extensão.",
+      "delivery": "Sequência de aula, oficina prática ou curso para uma turma. Parte do material também pode ser usada de forma autônoma.",
+      "next": "Escolher quais cursos podem funcionar a distância e quais valem o tempo de uma turma acompanhada.",
+      "resources": [
+        {
+          "title": "Reflexões Ambientais",
+          "description": "Curso interativo de letramento climático e justiça ambiental.",
+          "url": "https://reflexoes-ambientais-vida.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "BiblioPoll",
+          "url": "https://ernandes-sobreira.github.io/BiblioPoll/",
+          "description": "Perguntas e respostas ao vivo para aulas e oficinas."
+        },
+        {
+          "title": "Pantanal em Voz",
+          "description": "Oficina de comunicação ambiental.",
+          "url": "https://pantanal-em-voz.ernandes-sobreira.chatgpt.site"
+        },
+        {
+          "title": "Crescimento e limites",
+          "description": "Laboratório do CIC para matemática e biologia.",
+          "url": "https://cic-crescimento-limites.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "consultoria-ambiental",
+      "group": "orientar",
+      "title": "Consultoria ambiental",
+      "subtitle": "Água, clima, ecologia e interpretação do território.",
+      "stage": "experiencia",
+      "mode": "agenda",
+      "skill": "Relaciono desenho da coleta, variação ambiental e resultados de monitoramento para responder a uma pergunta técnica.",
+      "audience": "Equipes de monitoramento, laboratórios e consultorias ambientais.",
+      "delivery": "Na Japuíra, posso preparar um diagnóstico com os dados existentes, comparar campanhas e entregar mapas com uma síntese interpretativa.",
+      "next": "Escolher quais temas manter no portfólio como experiência e quais aceitar apenas quando houver disponibilidade.",
+      "resources": [
+        {
+          "title": "IQA-Fácil",
+          "url": "https://ernandes-sobreira.github.io/IQA-facil/",
+          "description": "Cálculo e comparação do índice de qualidade da água."
+        },
+        {
+          "title": "Cota do rio Paraguai",
+          "url": "https://ernandes-sobreira.github.io/cota-rio-paraguai/",
+          "description": "Série de referência para interpretar o pulso do rio."
+        },
+        {
+          "title": "JUSTA-MT",
+          "url": "https://ernandes-sobreira.github.io/justa-MT/",
+          "description": "Indicadores territoriais e de justiça climática em Mato Grosso."
+        }
+      ]
+    },
+    {
+      "id": "relatorios",
+      "group": "orientar",
+      "title": "Análise de relatórios",
+      "subtitle": "Revisão técnica de dados, conclusões e entregas.",
+      "stage": "experiencia",
+      "mode": "agenda",
+      "skill": "Cruzo a pergunta do relatório com métodos, unidades, tabelas, figuras e conclusões. Identifico divergências e explico como corrigi-las.",
+      "audience": "Equipes de pesquisa, projetos de extensão e responsáveis por relatórios técnicos.",
+      "delivery": "Relatório comentado, lista de divergências e quadro do que precisa ser corrigido antes da entrega.",
+      "next": "Preparar um exemplo com dados públicos e definir o limite de páginas e o tipo de revisão.",
+      "resources": [
+        {
+          "title": "Dados de referência do rio Paraguai",
+          "url": "https://ernandes-sobreira.github.io/cota-rio-paraguai/",
+          "description": "Fonte pública para montar um exemplo de conferência de série temporal."
+        },
+        {
+          "title": "Observatório Científico PPGCA",
+          "description": "Exemplo de indicadores acompanhados de fontes e limites de cobertura.",
+          "url": "https://ppgca-observatorio-cientifico.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "consultoria-estatistica",
+      "group": "orientar",
+      "title": "Consultoria estatística",
+      "subtitle": "Delineamento, análise e interpretação acompanhada.",
+      "stage": "experiencia",
+      "mode": "agenda",
+      "skill": "Parto da pergunta e da unidade amostral para decidir o que os dados permitem comparar, representar e concluir.",
+      "audience": "Pesquisadores, orientadores, estudantes e equipes técnicas.",
+      "delivery": "Plano analítico, base conferida, gráficos e interpretação discutida com a equipe. O escopo pode ser uma única pergunta.",
+      "next": "Delimitar o apoio que cabe na agenda docente e quais etapas podem ser feitas na plataforma de análises.",
+      "resources": [
+        {
+          "title": "Amostradinho",
+          "description": "Desenho amostral visual, coleta offline e análises preliminares.",
+          "url": "https://delineia-ciencia.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "StatLab",
+          "url": "https://ernandes-sobreira.github.io/stat-lab/",
+          "description": "Laboratório interativo para explorar distribuições e resultados."
+        },
+        {
+          "title": "Sala de Análise Bibliométrica",
+          "url": "https://ernandes-sobreira.github.io/sala-bibliometrica/",
+          "description": "Análises, redes e visualizações em revisões da literatura."
+        }
+      ]
+    },
+    {
+      "id": "apresentacoes",
+      "group": "orientar",
+      "title": "Consultoria de apresentações e defesas",
+      "subtitle": "Roteiro, figuras, slides e preparo para a banca.",
+      "stage": "experiencia",
+      "mode": "agenda",
+      "skill": "Organizo a história de uma pesquisa, escolho o que mostrar nos gráficos e preparo o apresentador para explicar os resultados.",
+      "audience": "Estudantes em qualificação ou defesa, pesquisadores e palestrantes.",
+      "delivery": "Roteiro comentado, revisão de slides e ensaio de perguntas. As ferramentas podem ser usadas separadamente.",
+      "next": "Consolidar um exemplo de apresentação e decidir se a experiência será autônoma ou acompanhada.",
+      "resources": [
+        {
+          "title": "A Arte de Apresentar Ciência",
+          "description": "Plataforma para construir apresentações a partir de dados e projetos.",
+          "url": "https://arte-apresentar-ciencia.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "PreBanca",
+          "url": "https://ernandes-sobreira.github.io/preparado-pra-defesa/",
+          "description": "Simulação de perguntas para preparação da defesa."
+        },
+        {
+          "title": "Perfil para eventos",
+          "url": "https://ernandes-sobreira.github.io/meu-mundo/palestras/",
+          "description": "Minicurrículo e galeria pública de palestras e trabalho de campo."
+        }
+      ]
+    },
+    {
+      "id": "monografias-tcc",
+      "group": "orientar",
+      "title": "Orientação de monografias e TCCs",
+      "subtitle": "Projetos, dissertações, teses e escrita acadêmica.",
+      "stage": "experiencia",
+      "mode": "agenda",
+      "skill": "Oriento a ligação entre pergunta, objetivos, método, resultados e produto, respeitando a autoria de quem escreve.",
+      "audience": "Graduandos, pós-graduandos e orientadores.",
+      "delivery": "Leitura comentada de um projeto ou capítulo e roteiro de revisão, com o público, o produto e a entrega bem definidos.",
+      "next": "Separar modelos para projeto, texto final e produto técnico. Escolher quais podem ser usados pelo próprio estudante.",
+      "resources": [
+        {
+          "title": "Projeto Claro — Japuíra",
+          "description": "Orientador digital para avaliar e aprimorar projetos de TCC, mestrado e doutorado.",
+          "url": "https://japuira-projeto-claro.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "Laboratório de perguntas de TCC",
+          "url": "https://ernandes-sobreira.github.io/lab-de-perguntas-tcc/",
+          "description": "Material de apoio à formulação de perguntas de pesquisa."
+        },
+        {
+          "title": "Amostradinho",
+          "description": "Ferramenta para justificar o delineamento e planejar a coleta.",
+          "url": "https://delineia-ciencia.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "easy-lattes",
+      "group": "gerir",
+      "title": "Easy Lattes",
+      "subtitle": "Currículo, comprovantes e auditoria por créditos.",
+      "stage": "melhoria",
+      "mode": "digital",
+      "skill": "Converto um XML do Lattes em uma visão organizada da produção e das lacunas a revisar.",
+      "audience": "Docentes e pesquisadores que precisam conferir o próprio currículo.",
+      "delivery": "Importação de XML, verificação de lacunas, organização de comprovantes e exportação de relatório. Modelo desejado de recarga de créditos.",
+      "next": "Simplificar o primeiro acesso, validar o tratamento dos comprovantes e testar compra, consumo e reposição de créditos.",
+      "resources": [
+        {
+          "title": "Abrir Easy Lattes",
+          "url": "https://ernandes-sobreira.github.io/easy-lattes/",
+          "description": "Aplicação com dados de demonstração e importação de currículo."
+        },
+        {
+          "title": "Código do Easy Lattes",
+          "url": "https://github.com/ernandes-sobreira/easy-lattes",
+          "description": "Versões e documentação do projeto."
+        },
+        {
+          "title": "Órbita",
+          "description": "Exploração individual do currículo, das orientações e dos projetos.",
+          "url": "https://lattes-pesquisador.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "mona",
+      "group": "gerir",
+      "title": "MONA",
+      "subtitle": "Assistente para organizar a vida acadêmica.",
+      "stage": "melhoria",
+      "mode": "digital",
+      "skill": "Organizo atividades, projetos e orientações acadêmicas para reunir as evidências necessárias quando chega a hora de prestar informações.",
+      "audience": "Docentes e pesquisadores.",
+      "delivery": "Assistente individual para registrar atividades, consultar projetos e acompanhar orientandos.",
+      "next": "Preparar uma demonstração com dados fictícios, testar a entrada de outro usuário e definir período de acesso e uso de IA.",
+      "resources": [
+        {
+          "title": "Abrir MONA",
+          "description": "Acesso à assistente acadêmica conforme as permissões da conta.",
+          "url": "https://mona-academica.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "estatistica-viva",
+      "group": "gerir",
+      "title": "Estatística Viva",
+      "subtitle": "Plataforma de análise da planilha ao relatório.",
+      "stage": "uso",
+      "mode": "digital",
+      "skill": "Organizo as etapas da análise para que o pesquisador trabalhe com sua própria planilha e entenda o resultado.",
+      "audience": "Estudantes, docentes e pesquisadores com dados próprios.",
+      "delivery": "Fluxo guiado para importar os dados, conduzir a análise e produzir uma saída interpretável.",
+      "next": "Conferir resultados e exportações com bases conhecidas e delimitar o que o acesso digital inclui.",
+      "resources": [
+        {
+          "title": "Abrir Estatística Viva",
+          "description": "Plataforma de análise estatística guiada para pesquisa científica.",
+          "url": "https://estatistica-viva-ernandes.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "equipes-e-ppgs",
+      "group": "gerir",
+      "title": "Equipes e pós-graduação",
+      "subtitle": "Laboratórios, projetos de campo e indicadores de PPGs.",
+      "stage": "uso",
+      "mode": "institucional",
+      "skill": "Estruturo o acompanhamento de orientações, tarefas, evidências, produção e formação em grupos de pesquisa.",
+      "audience": "Coordenações de laboratórios, projetos, programas de pós-graduação e pró-reitorias.",
+      "delivery": "Ambiente de equipe, painel de entregas de campo ou observatório de indicadores, conforme a instituição.",
+      "next": "Montar demonstrações independentes e escolher qual solução oferece maior utilidade para outra equipe.",
+      "resources": [
+        {
+          "title": "Carbonautas",
+          "url": "https://ernandes-sobreira.github.io/carbonautas/",
+          "description": "Gestão de grupo de pesquisa, atividades, documentos e produtos."
+        },
+        {
+          "title": "Pulso Norte",
+          "description": "Tarefas e evidências da equipe de campo do DSIP.",
+          "url": "https://pulso-norte-dsip.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "Observatório Científico PPGCA",
+          "description": "Produção, coautorias, formação e internacionalização.",
+          "url": "https://ppgca-observatorio-cientifico.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "Avaliação de Disciplinas",
+          "description": "Ferramenta institucional de avaliação do PPGCA.",
+          "url": "https://avaliacao-disciplinas-ppgca-unemat.ernandes-sobreira.chatgpt.site"
+        }
+      ]
+    },
+    {
+      "id": "prestacao-de-contas",
+      "group": "gerir",
+      "title": "Prestação de contas de projetos",
+      "subtitle": "Finanças de projetos e negociação com FAPEMAT e CAPES.",
+      "stage": "melhoria",
+      "mode": "institucional",
+      "skill": "Organizo orçamento, despesas e documentos para acompanhar a execução financeira de projetos.",
+      "audience": "Coordenações de projetos e instituições de fomento.",
+      "delivery": "Painel de prestação de contas com orçamento por item e registro de gastos. O fluxo documentado é o da FAPEMAT.",
+      "next": "Demonstrar o percurso de uma despesa com dados fictícios e validar separadamente as exigências da CAPES antes de negociar.",
+      "resources": [
+        {
+          "title": "Documentação do painel",
+          "url": "https://github.com/ernandes-sobreira/presta-conta-fapemat",
+          "description": "Descrição pública do sistema e das verificações da FAPEMAT."
+        }
+      ]
+    },
+    {
+      "id": "pesquisa-e-campo",
+      "group": "pesquisar",
+      "title": "Pesquisa e campo",
+      "subtitle": "Água, carbono, qualidade do ar e cartografia.",
+      "stage": "experiencia",
+      "mode": "institucional",
+      "skill": "Integro amostragem de campo, estatística e geoprocessamento para estudar água, carbono e clima no Pantanal, Cerrado e Amazônia.",
+      "audience": "Laboratórios, redes de pesquisa, estudantes e parceiros institucionais.",
+      "delivery": "Protocolos, dados analisados, artigos, mapas e plataformas de apoio. O LAKE-C é uma das frentes de campo.",
+      "next": "Identificar protocolos e rotinas que podem ser reaproveitados em outras pesquisas e manter os vínculos de autoria.",
+      "resources": [
+        {
+          "title": "Flux-Calc",
+          "url": "https://ernandes-sobreira.github.io/flux-calc/",
+          "description": "Calculadora de fluxos em câmaras estáticas."
+        },
+        {
+          "title": "CO₂-Play",
+          "url": "https://ernandes-sobreira.github.io/CO2-play/",
+          "description": "Exploração de curvas e fluxos a partir de planilhas."
+        },
+        {
+          "title": "Atlas do carbono no Pantanal",
+          "description": "Material interativo associado a um artigo de bibliometria.",
+          "url": "https://carbono-no-pantanal-atlas.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        },
+        {
+          "title": "Clima, Saúde e Território",
+          "description": "Indicadores, estatística e vulnerabilidade climática em Cáceres.",
+          "url": "https://clima-saude-territorios.ernandes-sobreira.chatgpt.site",
+          "access": "Acesso conforme a conta"
+        }
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "group": "pesquisar",
+      "title": "Desenvolvimento de ferramentas",
+      "subtitle": "Do problema concreto a um aplicativo ou painel.",
+      "stage": "experiencia",
+      "mode": "digital",
+      "skill": "Desenho ferramentas digitais a partir de um problema de trabalho, reúno os dados e testo o percurso de quem vai usá-las.",
+      "audience": "Turmas, grupos de pesquisa e equipes que repetem uma rotina em planilhas ou formulários.",
+      "delivery": "Protótipo navegável, painel de dados ou coleção de ferramentas organizado por finalidade.",
+      "next": "Identificar soluções reutilizáveis e separar experimentos anteriores dos projetos que merecem manutenção.",
+      "resources": [
+        {
+          "title": "Catálogo de aplicativos do hub",
+          "url": "https://ernandes-sobreira.github.io/meu-hub/",
+          "description": "Inventário com filtros por área, tipo, validação e registro de software."
+        },
+        {
+          "title": "Projetos públicos de Ernandes",
+          "url": "https://github.com/ernandes-sobreira",
+          "description": "Código e histórico das aplicações publicadas."
+        }
+      ]
+    },
+    {
+      "id": "vida-e-trajetoria",
+      "group": "pesquisar",
+      "title": "Vida pessoal e trajetória",
+      "subtitle": "Interesses, projetos pessoais e tempo disponível.",
+      "stage": "organizar",
+      "mode": "pessoal",
+      "skill": "Reconheço como família, vida em Cáceres, trabalho de campo e criação de projetos orientam minhas escolhas.",
+      "audience": "Uso pessoal, para refletir e decidir onde colocar tempo e energia.",
+      "delivery": "Registro das áreas que quero desenvolver, retomar ou manter como parte da minha trajetória.",
+      "next": "Anotar uma prioridade pessoal e quanto espaço ela deve ocupar ao lado da docência e da pesquisa.",
+      "resources": [
+        {
+          "title": "Trajetória e galeria pública",
+          "url": "https://ernandes-sobreira.github.io/meu-mundo/palestras/",
+          "description": "Perfil para eventos e registros públicos de palestras, campo e extensão."
+        }
+      ]
+    }
+  ],
+  "selected": [
+    "https://ernandes-sobreira.github.io/jogos-ambientais/2026-11-06-lagoa-viva.html",
+    "https://ernandes-sobreira.github.io/agua-vs-fogo/",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/2026-06-25-abelha-mensageira.html",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/onca-no-rastro/",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/2026-06-21-bacia-viva.html",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/2026-11-23-mosaico-pantanal.html",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/2026-06-25-mare-de-decisoes.html",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/2026-11-07-microbio-em-acao.html",
+    "https://ernandes-sobreira.github.io/jogos-ambientais/viola-de-cocho/",
+    "https://ernandes-sobreira.github.io/carboninho/"
+  ],
+  "supplemental": [
+    {
+      "name": "Carbono Quiz",
+      "file": "https://ernandes-sobreira.github.io/carbon/",
+      "theme": "Quiz sobre o carbono.",
+      "genre": "Quiz",
+      "disciplines": []
+    },
+    {
+      "name": "Há sorte em ciência?",
+      "file": "https://ernandes-sobreira.github.io/ha-sorte-em-ciencia/",
+      "theme": "Dinâmica para pensar o papel do acaso na pesquisa.",
+      "genre": "Dinâmica científica",
+      "disciplines": []
+    },
+    {
+      "name": "Roleta científica",
+      "file": "https://ernandes-sobreira.github.io/roleta-cientifica/",
+      "theme": "Sorteio de tarefas científicas para a turma.",
+      "genre": "Dinâmica de aula",
+      "disciplines": []
+    },
+    {
+      "name": "Chuva & Dengue",
+      "file": "https://ernandes-sobreira.github.io/chuva-dengue/",
+      "theme": "Relações entre chuva e dengue.",
+      "genre": "Jogo educativo",
+      "disciplines": []
+    },
+    {
+      "name": "Dado & Deveres",
+      "file": "https://ernandes-sobreira.github.io/dado-e-deveres/",
+      "theme": "Sorteio de atividades universitárias.",
+      "genre": "Dinâmica de aula",
+      "disciplines": []
+    },
+    {
+      "name": "EcoContexto",
+      "file": "https://ernandes-sobreira.github.io/pantanal-contexto/",
+      "theme": "Palavras e contextos ambientais.",
+      "genre": "Jogo de palavras",
+      "disciplines": []
+    },
+    {
+      "name": "Banca Ativa",
+      "file": "https://ernandes-sobreira.github.io/meu-hub/banca-ativa.html",
+      "theme": "Sorteio e dinâmica de participação em sala.",
+      "genre": "Dinâmica de aula",
+      "disciplines": []
+    },
+    {
+      "name": "Jogo Científico Integrador",
+      "file": "https://ernandes-sobreira.github.io/science-hub/",
+      "theme": "Carbono, algas, peixes e macroinvertebrados.",
+      "genre": "Quiz científico",
+      "disciplines": []
+    },
+    {
+      "name": "Stop Terra",
+      "file": "https://stop-terra.ernandes-sobreira.chatgpt.site",
+      "theme": "Salas por código com categorias de clima, água e meio ambiente.",
+      "genre": "Jogo de palavras",
+      "disciplines": []
+    }
+  ]
+}
