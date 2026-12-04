@@ -318,7 +318,9 @@ async function renderGames(section,area) {
       return words.every(w=>normalize([g.title,g.theme,g.genre,...g.subjects].join(" ")).includes(w));
     });
     if(selection.value==="selected") filtered.sort((a,b)=>catalog.selected.indexOf(a.url)-catalog.selected.indexOf(b.url));
-    total.textContent=filtered.length===0?"0 resultados":Math.min(limit,filtered.length)+" de "+filtered.length+" resultados";
+    total.textContent=filtered.length>1
+      ? Math.min(limit,filtered.length)+" de "+filtered.length+" resultados"
+      : filtered.length+(filtered.length===1?" resultado":" resultados");
     detail.hidden=selection.value!=="selected";detail.textContent=detail.hidden?"":"Seleção para possível venda avulsa. A atividade inicial de cada jogo foi experimentada.";
     list.replaceChildren();
     for(const g of filtered.slice(0,limit)){
@@ -390,22 +392,34 @@ function focusView() {
   if(entries.length) view.append(append(el("div","controls"),field("Prioridade",filter),link("Explorar outras áreas","#areas","btn")));
   view.append(content,backup);
 }
-function importReferencePrices(fragment) {
-  const params=new URLSearchParams(fragment.split("?")[1]||""), plan=readPlan();
-  let changed=false;
+function referencePrices(fragment) {
+  document.title="Meus preços de referência | Meu portfólio";
+  const params=new URLSearchParams(fragment.split("?")[1]||"");
+  const prices=new Map();
+  const list=el("dl","reference-list");
   for(const id of PRICE_AREAS) {
     const price=priceValue(params.get(id));
-    if(price!==null && plan[id]?.price===undefined) {plan[id]={...plan[id],price};changed=true;}
+    if(price===null) continue;
+    prices.set(id,price);
+    const label=id==="jogos"?"Por jogo avulso":areasById.get(id).title;
+    list.append(append(el("div"),el("dt",null,label),el("dd",null,price.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}))));
   }
-  if(changed && writePlan(plan)) toast("Preços de referência salvos neste navegador.");
-  history.replaceState(null,"",location.pathname+location.search+"#areas");
+  const head=append(el("section","focus-head"),el("h1",null,"Meus preços de referência"),el("p","lead","Estes são os valores de acesso que estou considerando. As fichas guardam os preços neste navegador. Os valores que eu já editei têm preferência."));
+  view.replaceChildren(link("← Voltar às áreas","#areas","crumb"),head);
+  if(!prices.size) {view.append(el("p","empty","Este link não contém preços válidos."));return;}
+  const save=button("Guardar referências e abrir Meu foco",()=>{
+    const plan=readPlan();
+    for(const [id,price] of prices) if(plan[id]?.price===undefined) plan[id]={...plan[id],price};
+    if(writePlan(plan)) {location.hash="foco";toast("Referências salvas neste navegador.");}
+  },true);
+  view.append(list,save);
 }
 function route() {
   if(!catalog) return;
-  let routeName=location.hash.slice(1);
-  if(routeName.startsWith("referencias?")) {importReferencePrices(routeName);routeName="areas";}
+  const routeName=location.hash.slice(1);
   updateNav();
   if(routeName==="foco") focusView();
+  else if(routeName.startsWith("referencias?")) referencePrices(routeName);
   else if(routeName.startsWith("area/")){
     const area=areasById.get(routeName.split("/")[1]);
     if(area) details(area);
